@@ -1,0 +1,10 @@
+{
+  "acceleration_threshold": 0.8587606369643778,
+  "n_countries": 210,
+  "n_observations": 9450,
+  "year_range": [
+    1980,
+    2024
+  ],
+  "min_timepoints_per_country": 5
+}
