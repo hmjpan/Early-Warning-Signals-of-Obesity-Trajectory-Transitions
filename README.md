@@ -48,19 +48,6 @@ The manuscript has been prepared for submission to the *International Journal of
 │   ├── panel_with_accel.csv      # Panel with acceleration metrics
 │   ├── ews_indicators.csv        # Rolling-window EWS values per country-year
 │   └── ews_trends.csv            # Kendall tau trends per country
-├── results/                # Output figures and tables
-│   ├── fig1_ews_overview.png         # EWS distribution and associations
-│   ├── fig2_country_examples.png     # Country time series examples
-│   ├── fig3_sensitivity_analysis.png # Sensitivity checks
-│   ├── fig4_prospective_validation.png # Prospective prediction
-│   ├── fig5_country_case_studies.png # Case study trajectories
-│   ├── fig6_world_ews_risk_map.*     # Global risk map (PNG/SVG/PDF)
-│   ├── global_risk_map.csv           # Risk scores per country
-│   └── country_ews_risk_levels.csv   # EWS risk classifications
-├── paper/                  # Manuscript (IJO submission)
-│   ├── manuscript_IJO.md       # Main text
-│   ├── supplementary_IJO.md    # Supplementary materials (Tables S1–S12, Figures S1–S4)
-│   └── cover_letter.md         # Cover letter to editors
 ├── requirements.txt
 ├── LICENSE
 └── README.md
@@ -178,24 +165,10 @@ For each country's BMI time series, four EWS indicators were computed from 5-yea
 - Region fixed-effects OLS
 - Sex-stratified analyses
 
-## Citation
 
-```bibtex
-@article{zhang2025ews,
-  title={Early Warning Signals of Obesity Trajectory Transitions: A Complex Systems Analysis across 210 Countries, 1980--2024},
-  author={Zhang, Dongdong},
-  journal={International Journal of Obesity},
-  year={2025},
-  note={Manuscript submitted for publication}
-}
-```
 
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
-## Contact
 
-**Dongdong Zhang**
-Wuwei Center for Disease Control and Prevention, Wuwei, China
-Email: mcmojiepan@gmail.com
